@@ -9,6 +9,12 @@ $("body").on("keypress", function () {
   }
 });
 
+$("body").on("click", function () {
+  if (level === 0) {
+    nextSequence();
+  }
+});
+
 function nextSequence() {
   var randomNumber = Math.floor(Math.random() * 4);
   var randomChosenColour = buttonColours[randomNumber];
